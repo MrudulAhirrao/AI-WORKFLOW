@@ -1,0 +1,160 @@
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+.app-header {
+  width: 100%;
+  padding: 12px 20px;
+  background-color: #282c34;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 500;
+  box-sizing: border-box; 
+}
+.app-main {
+  display: flex;
+  flex-grow: 1; 
+  height: 100%; 
+}
+
+.component-panel {
+  width: 250px;
+  border-right: 1px solid #ddd;
+  background-color: #f7f7f7;
+  padding: 15px;
+  box-sizing: border-box;
+}
+.workspace-panel {
+  flex-grow: 1; 
+  height: 100%;
+  background-color: #ffffff;
+}
+.config-panel {
+  width: 300px;
+  border-left: 1px solid #ddd;
+  background-color: #f7f7f7;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+.component-item {
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  background: #fff;
+  border: 1px solid #0041d0;
+  border-radius: 5px;
+  cursor: grab;
+  font-weight: 500;
+  text-align: center;
+}
+
+.component-item:active {
+  cursor: grabbing;
+}
+
+.execution-controls {
+  position: absolute;
+  top: 8px;
+  right: 320px; 
+  z-index: 10;
+}
+
+.execution-controls button {
+  padding: 10px 15px;
+  font-size: 1rem;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.execution-controls button:hover {
+  background-color: #218838;
+}
+
+.file-uploader {
+  margin-top: 20px;
+  border-top: 1px dashed #aaa;
+  padding-top: 20px;
+}
+.file-uploader input {
+  display: block;
+  margin-bottom: 10px;
+}
+.file-uploader button {
+  padding: 8px 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.file-uploader button:disabled {
+  background-color: #aaa;
+}
+.upload-message {
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
+
+.save-button {
+  position: absolute;
+  top: 15px;
+  right: 480px; 
+  z-index: 10;
+  padding: 10px 15px;
+  font-size: 1rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.save-button:hover {
+  background-color: #0056b3;
+}
+.sidebar-divider {
+  margin-top: 30px;
+  border: 0;
+  border-top: 1px dashed #aaa;
+}
+
+.saved-workflow-list {
+  margin-top: 10px;
+}
+
+.saved-workflow-item {
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.saved-workflow-item:hover {
+  background: #f0f0f0;
+  border-color: #007bff;
+}
+
+.react-flow__controls button {
+  background-color: #f7f7f7;
+  border: 1px solid #ddd;
+}
+.react-flow__controls button:hover {
+  background-color: #f0f0f0;
+}

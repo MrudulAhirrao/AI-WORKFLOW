@@ -1,0 +1,19 @@
+# backend/requirements.txt
+
+fastapi
+uvicorn[standard]
+psycopg2-binary
+sqlalchemy
+pydantic
+python-dotenv
+alembic  
+asyncpg 
+pydantic-settings
+python-multipart
+# --- We will add these later, but let's list them ---
+pymupdf
+sentence-transformers
+chromadb
+google-generativeai
+openai
+httpx
